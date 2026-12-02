@@ -1,6 +1,9 @@
 # Orbinum Ambassador Program
 
-<img width="1914" height="910" alt="Orbinum Ambassador Program" src="https://github.com/user-attachments/assets/02aef89d-e641-49bd-9491-99d48f422b53" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
+  <img alt="Orbinum Ambassador Program" src="./assets/banner-light.png" width="100%" />
+</picture>
 
 [Orbinum Network](https://orbinum.network/) is a privacy Layer 1 that institutions can actually use: private transfers hide the sender, recipient and amount, and a disclosure key can prove a payment to a specific counterparty when needed.
 
