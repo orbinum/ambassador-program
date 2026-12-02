@@ -122,7 +122,7 @@ A **Technical ambassador Program** will open after mainnet, alongside the builde
 
 ## Apply
 
-Join the [Orbinum Discord](https://discord.com/invite/orbinum), introduce yourself in the community channels, and request the Ambassador role in `#ambassador-chat`.
+Apply through the [application form](https://forms.gle/GKk6rv2RzavsV7YX6), then join the [Orbinum Discord](https://discord.com/invite/orbinum) and introduce yourself in the community channels.
 
 ---
 Updated on the 16th September 2026

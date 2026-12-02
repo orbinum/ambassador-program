@@ -38,7 +38,7 @@ Members of the [Ambassador-Owned Validator](./ambassador-validator.md) pilot, an
 
 ## How to get listed
 
-1. Join the [Orbinum Discord](https://discord.com/invite/orbinum) and request the Ambassador role in `#ambassador-chat`.
+1. Apply through the [application form](https://forms.gle/GKk6rv2RzavsV7YX6) and join the [Orbinum Discord](https://discord.com/invite/orbinum).
 2. Submit your first monthly contribution report as an issue on this repository.
 3. On acceptance, you are added here with `Trial` status. Status changes to `Active` after the 1-month assessment.
 

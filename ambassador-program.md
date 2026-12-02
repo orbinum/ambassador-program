@@ -58,7 +58,7 @@ Scores and rewards are published on the program [SPREADSHEET](https://docs.googl
 
 ## Join Now
 
-Join the [Orbinum Discord](https://discord.com/invite/orbinum), introduce yourself, and request the Ambassador role in `#ambassador-chat`.
+Apply through the [application form](https://forms.gle/GKk6rv2RzavsV7YX6) and join the [Orbinum Discord](https://discord.com/invite/orbinum) to introduce yourself.
 
 ---
 Updated on the 2nd December 2026
