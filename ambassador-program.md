@@ -46,31 +46,13 @@ For any other type of contribution not listed above, please reach out to the tea
 
 ## Submission
 
-Submit your contribution by creating an issue on this repository, **no later than the 5th day of the following month**. Late submissions will not be accepted.
+Submit your contribution using the **[Monthly Contribution Report](https://github.com/orbinum/ambassador-program/issues/new?template=monthly-contribution.yml)** issue template, **no later than the 5th day of the following month**. Late submissions will not be accepted.
 
-**Report Format Example**
+- One report per month, with everything in the issue. To fix something, edit the issue instead of adding comments.
+- Each task needs evidence: public links and screenshots from the reporting month.
+- The issue is public. Do not include your legal name or other personal data beyond your handles and wallet.
 
-```
-Title: September 2026 Contribution - ambassador's name
-
-Telegram Username: @ToTheMoon
-Discord Username: @ToTheMoon
-ORB Wallet Address: 0x...
-
-Contributions:
-
-1. CM - Managed and supported the local and main community chats.
-   * [Combot statistics link]
-   * [screenshots/examples of translated announcements]
-
-2. DOC - Wrote a builder quickstart for deploying a Solidity contract on Orbinum.
-   * [PR link or document link]
-
-3. CC - Wrote an article or took a video on Youtube explaining selective disclosure.
-   * [link to article and statistics screenshot]
-```
-
-Scores and rewards are published on the program [SPREADSHEET](https://docs.google.com/spreadsheets/d/1xNLr76EFKrFXxTTJXISaZR8k_g43JhOJIfPU5vawRoE/edit?gid=1265522897#gid=1265522897) *(link to scoring spreadsheet)*, using the same template and calculation method as the report format above.
+Scores and rewards are published on the program [SPREADSHEET](https://docs.google.com/spreadsheets/d/1xNLr76EFKrFXxTTJXISaZR8k_g43JhOJIfPU5vawRoE/edit?gid=1265522897#gid=1265522897) *(link to scoring spreadsheet)*, using the calculation method in the example spreadsheet.
 
 ---
 

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Apply to become an ambassador
+    url: https://forms.gle/GKk6rv2RzavsV7YX6
+    about: Not an ambassador yet? Apply through the form, not with an issue.

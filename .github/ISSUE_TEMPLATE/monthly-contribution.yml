@@ -1,0 +1,108 @@
+name: Monthly Contribution Report
+description: Submit your ambassador contributions for one month. Deadline is the 5th of the following month.
+title: "[Month Year] Contribution - [your name]"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One report per month. Put everything in this form. If you need to fix something, **edit the issue** instead of adding comments.
+        This issue is **public**. Do not include your legal name, email, phone number or any other personal data beyond the handles below.
+        Task descriptions and evaluation criteria: [ambassador-program.md](https://github.com/orbinum/ambassador-program/blob/main/ambassador-program.md).
+
+  - type: input
+    id: month
+    attributes:
+      label: Reporting month
+      placeholder: November 2026
+    validations:
+      required: true
+
+  - type: input
+    id: telegram
+    attributes:
+      label: Telegram username
+      placeholder: "@handle"
+    validations:
+      required: true
+
+  - type: input
+    id: discord
+    attributes:
+      label: Discord username
+      placeholder: handle
+    validations:
+      required: true
+
+  - type: input
+    id: x
+    attributes:
+      label: X handle
+      description: Must match the handle in the ambassador list.
+      placeholder: "@handle"
+    validations:
+      required: true
+
+  - type: input
+    id: wallet
+    attributes:
+      label: ORB wallet address
+      placeholder: 0x...
+    validations:
+      required: true
+
+  - type: textarea
+    id: cm
+    attributes:
+      label: CM - Community Management (core)
+      description: |
+        - Combot statistics link for your Telegram group
+        - Examples of support interactions (local group and/or main Discord)
+        - Links to announcements, docs or articles you translated
+      placeholder: |
+        Combot: https://combot.org/c/...
+        Support: answered testnet/staking questions in Orbinum Indonesia TG and main Discord, e.g. ...
+        Translations: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: sm
+    attributes:
+      label: SM - Social Media Engagement (core)
+      description: |
+        - One screenshot of your X account analytics overview for the month (impressions, engagement, followers)
+        - Links to all your Orbinum-related posts this month (target: 2 per week)
+        - Optional: analytics screenshots of your top 2-3 Orbinum posts
+        Per-tweet screenshots of every post are not required.
+      placeholder: |
+        Account overview: (paste screenshot)
+        Posts:
+        1. https://x.com/...
+        2. https://x.com/...
+    validations:
+      required: true
+
+  - type: textarea
+    id: optional
+    attributes:
+      label: Optional tasks (up to 2)
+      description: |
+        Start each entry with the task ID: DOC, CC, EM, BD or VAL. If more than 2 are listed, only the best 2 are scored.
+        If it was group work, say so and name the other ambassadors.
+      placeholder: |
+        DOC - Translated the staking guide into Indonesian.
+          * PR: https://github.com/...
+
+        CC - Article explaining selective disclosure.
+          * https://medium.com/...
+          * Stats: (screenshot)
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: All links are public and all evidence is from the reporting month.
+          required: true
+        - label: Content I submit is my own original work, or properly credited.
+          required: true
