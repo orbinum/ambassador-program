@@ -1,6 +1,7 @@
 name: Monthly Contribution Report
 description: Submit your ambassador contributions for one month. Deadline is the 5th of the following month.
 title: "[Month Year] Contribution - [your name]"
+labels: ["report"]
 body:
   - type: markdown
     attributes:
