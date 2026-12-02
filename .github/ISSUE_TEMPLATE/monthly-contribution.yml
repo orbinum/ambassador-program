@@ -72,7 +72,7 @@ body:
     attributes:
       label: SM - Social Media Engagement (core)
       description: |
-        - One screenshot of your X account analytics overview for the month (impressions, engagement, followers)
+        - One screenshot of your X account analytics overview for the month (impressions, engagement, followers). No X Premium? List the public view count next to each post instead.
         - Links to all your Orbinum-related posts this month (target: 2 per week)
         - Optional: analytics screenshots of your top 2-3 Orbinum posts
         Per-tweet screenshots of every post are not required.
