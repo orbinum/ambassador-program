@@ -26,7 +26,7 @@
 | ID | Description | Required Quantity | KPI | Max Points |
 | --- | --- | --- | --- | --- |
 | CM | **Community Management** — Support and manage your local community by answering questions and providing necessary information. This includes translating official announcements, documentation and articles into your local language. Those who do not have a local community, or have a small one, are required to extend their support to the main Discord community. Please install Combot on your Telegram channel so that you can provide statistics with a Combot link. <br/><br/> **Evaluation criteria** — Local community support, Discord support, community size, activity level, relevance, quantity, news and articles posted, proactive support, overall impact on the community. | Day to day | Interaction & Growth | 25 |
-| SM | **Social Media Engagement** — Put "Orbinum Network Ambassador" on your X account. Create short quality content or memes on X or other social platforms. Share your posts with your local community and get them to amplify. Share your X analytics every month. <br/><br/> **Evaluation criteria** — Content quality and quantity, threads, relevance, brand awareness, business development, analytics, impact, creativity, visibility. <br/><br/> **Note** — *The relentless promotion of a specific project built on Orbinum, by being an ambassador or core team member of that project, will not be taken into account.* | 2 per week | Quality & Interaction | 25 |
+| SM | **Social Media Engagement** — Put "Orbinum Network Ambassador" on your X account. Create short quality content or memes on X or other social platforms. Share your posts with your local community and get them to amplify. Share your X analytics every month: one screenshot of your account overview for the month (impressions, engagement, followers), plus links to all your Orbinum-related posts. Optionally, add analytics screenshots of your top 2–3 Orbinum posts. Per-tweet screenshots of every post are not required. <br/><br/> **Evaluation criteria** — Content quality and quantity, threads, relevance, brand awareness, business development, analytics, impact, creativity, visibility. <br/><br/> **Note** — *The relentless promotion of a specific project built on Orbinum, by being an ambassador or core team member of that project, will not be taken into account.* | 2 per week | Quality & Interaction | 25 |
 
 ---
 
@@ -63,14 +63,10 @@ Contributions:
    * [Combot statistics link]
    * [screenshots/examples of translated announcements]
 
-2. QS - Onboarded new users through the testnet quests.
-   * [screenshots of highlights to your support interactions]
-   * [ex: number of disclosure-key exchanges facilitated]
-
-3. DOC - Wrote a builder quickstart for deploying a Solidity contract on Orbinum.
+2. DOC - Wrote a builder quickstart for deploying a Solidity contract on Orbinum.
    * [PR link or document link]
 
-4. CC - Wrote an article or took a video on Youtube explaining selective disclosure.
+3. CC - Wrote an article or took a video on Youtube explaining selective disclosure.
    * [link to article and statistics screenshot]
 ```
 
@@ -83,4 +79,4 @@ Scores and rewards are published on the program [SPREADSHEET](https://docs.googl
 Join the [Orbinum Discord](https://discord.com/invite/orbinum), introduce yourself, and request the Ambassador role in `#ambassador-chat`.
 
 ---
-Updated on the 16th September 2026
+Updated on the 2nd December 2026
