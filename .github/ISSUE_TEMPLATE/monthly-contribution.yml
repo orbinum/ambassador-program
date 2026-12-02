@@ -8,7 +8,7 @@ body:
       value: |
         One report per month. Put everything in this form. If you need to fix something, **edit the issue** instead of adding comments.
         This issue is **public**. Do not include your legal name, email, phone number or any other personal data beyond the handles below.
-        Task descriptions and evaluation criteria: [ambassador-program.md](https://github.com/orbinum/ambassador-program/blob/main/ambassador-program.md).
+        Task descriptions, evaluation criteria and evidence rules: [program rules](https://github.com/orbinum/ambassador-program/blob/main/program/rules.md) and [how to report](https://github.com/orbinum/ambassador-program/blob/main/guides/reporting.md).
 
   - type: input
     id: month
