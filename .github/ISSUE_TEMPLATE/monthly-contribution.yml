@@ -47,7 +47,8 @@ body:
     id: wallet
     attributes:
       label: ORB wallet address
-      placeholder: 0x...
+      description: EVM (0x...) or Substrate (5...) address, both work.
+      placeholder: 0x... or 5...
     validations:
       required: true
 
