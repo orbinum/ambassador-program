@@ -14,6 +14,7 @@ Late reports are not accepted. Review and results dates are in the [calendar](./
 - **Everything goes in the issue body.** To fix or add something, edit the issue instead of adding comments.
 - **Only evidence from the reporting month counts.** A post from the 2nd of next month belongs in next month's report.
 - **Links must be public.** We can't score what we can't open.
+- **Only published work counts.** Drafts, unpublished articles and work still under review aren't scored. Report them in the month they're published.
 - **The issue is public.** Don't include your legal name or any personal data beyond your handles and wallet address.
 - **Wallet:** an EVM (`0x...`) or Substrate (`5...`) address both work.
 - **Group work:** say it's group work, name the other ambassadors, and describe your own part.
@@ -24,7 +25,7 @@ Late reports are not accepted. Review and results dates are in the [calendar](./
 | --- | --- |
 | **CM** | Combot statistics link for your Telegram group, examples of support interactions (screenshots or links), and links to the announcements you translated. |
 | **SM** | Links to all your Orbinum posts that month, plus one screenshot of your X account analytics overview (impressions, engagement, followers). **No X Premium?** List the public view count next to each post instead. Analytics for your top 2–3 posts are optional. You don't need a screenshot of every post. |
-| **DOC** | Pull request link, or the document you handed to the core team. |
+| **DOC** | Pull request link, or a public link to the published document. |
 | **CC** | Link to the article or video, plus its statistics. |
 | **EM** | Event announcement, date, number of participants, and photos or recording. |
 | **BD** | Who you contacted, what you pitched, and what was handed over to the core team. |
@@ -40,6 +41,7 @@ Leave out optional tasks you didn't do.
 | Reporting translated announcements as DOC | Moved to CM |
 | Reporting event attendance as BD, with no contacts | Scored low |
 | Counting the same post under two tasks | Counted once |
+| Submitting a draft or unpublished article | Not scored until published |
 | More than 2 optional tasks | Only the best 2 are scored |
 
 ## After you submit

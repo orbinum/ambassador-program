@@ -104,7 +104,7 @@ body:
     attributes:
       label: Confirmation
       options:
-        - label: All links are public and all evidence is from the reporting month.
+        - label: All links are public, point to published work (no drafts), and all evidence is from the reporting month.
           required: true
         - label: Content I submit is my own original work, or properly credited.
           required: true

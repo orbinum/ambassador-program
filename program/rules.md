@@ -72,6 +72,7 @@ Improve the official documentation: translate docs pages, write builder guides a
 Create **original** long-form content: an article, a written or video tutorial, or an explainer.
 
 - **X threads are scored under SM, not here.** X Articles do count as CC.
+- **Only published content is scored.** Drafts and articles still under review count in the month they're published.
 - Content that accurately explains the privacy architecture, selective disclosure or the compliance angle is weighted higher than general announcements.
 - **Evaluated on:** quality, originality, relevance, effort and reach.
 - **KPI:** Quality & Reach.
