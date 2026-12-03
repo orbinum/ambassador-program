@@ -65,6 +65,7 @@ We look for people who:
 | Document | Read it to learn |
 | --- | --- |
 | [Ambassador list](./ambassadors/list.md) | Current ambassadors, their status and the validator cohort |
+| [Scores](./ambassadors/scores/README.md) | Monthly scores, rewards and payouts, and how they're calculated |
 
 A **Technical Ambassador Program** will open after mainnet, alongside the builder ecosystem programme.
 

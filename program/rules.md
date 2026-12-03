@@ -108,7 +108,7 @@ Take part in the [Ambassador-Owned Validator](./validator.md) pilot: monitoring,
 - **Quarterly bonus:** an extra **30%** goes to ambassadors who average **≥90%** over a quarter.
 - **Group work:** if you work with other ambassadors (for example, co-running a local group or meetup), each of you reports it individually, says it's group work, and describes your own part. Points are given individually.
 - **Who scores:** the Growth Lead, with input from the core team. When the "Lead Ambassador" role is activated, a council of Lead Ambassadors may take over assessment.
-- Scores are published on the program [spreadsheet](https://docs.google.com/spreadsheets/d/1xNLr76EFKrFXxTTJXISaZR8k_g43JhOJIfPU5vawRoE/edit?gid=1265522897#gid=1265522897). See the [calculation example](https://docs.google.com/spreadsheets/d/1xNLr76EFKrFXxTTJXISaZR8k_g43JhOJIfPU5vawRoE/edit?gid=1487021475#gid=1487021475).
+- Scores and rewards are published in [`ambassadors/scores/`](../ambassadors/scores/README.md), one file per month, along with the full calculation.
 
 ## Reward pool
 

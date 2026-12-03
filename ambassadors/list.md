@@ -4,26 +4,26 @@ The current Orbinum Network ambassadors.
 
 **Status key:** `Trial` · `Active` · `Validator Cohort` · `Inactive`. See [what each status means](../program/rules.md#trial-period-and-status).
 
-| Ambassador | Region / Language | Telegram | Discord | X | Joined | Status |
-| --- | --- | --- | --- | --- | --- | --- |
-| Jjokkumi Dumok ORB | Korea / Korean | @sondhmam | @sontk8018! | @SYK7836458653 | 2026-11 | Trial |
-| Intern \| Nanotrading | Korea / Korean | @Intern_0_0 | @intern_0_0 | @Myhobby_YT | 2026-11 | Trial |
-| Haris Riyaz | India / English, Hindi, Urdu | @haris_011 | blueberry3341 | @HarisRiyaz5 | 2026-11 | Trial |
-| Tony | Vietnam / Vietnamese, English | @nilitii | @nilitii | @wintergrrrr | 2026-11 | Trial |
-| Nine | Vietnam / Vietnamese | @trong_hieu | chin2704 | @NineEligible | 2026-11 | Trial |
-| Chaerul Oemar Kusnaedi | Indonesia / Indonesian, Malay, English | @dexa555 | Dexanode | @0xdxa_ | 2026-11 | Trial |
-| SIL | Indonesia / English, Indonesian | @adudurizki | silweavers | @silweavers | 2026-11 | Trial |
-| rimuru10x | Philippines / English, Spanish, Tagalog | @Rimuru_10x | rimuru_10x | @rim_10x | 2026-11 | Trial |
-| Alchemist | Philippines / Tagalog, English | @Ungratefu | yin9628 | @flur_man | 2026-11 | Trial |
-| Hasan Demir | Türkiye / Turkish, English | @kutluhaneth | kutluhaneth | @kutluhaneth | 2026-11 | Trial |
-| Safihan | Russia / Russian, English | @Safihan | safihan_32501 | @SafihanR | 2026-11 | Trial |
-| Marco Da Rocha | Brazil / Portuguese, English | @pitcoin777 | pitcoin.astr | @pitcoin_ | 2026-11 | Trial |
-| nna10 | Brazil / Portuguese, English | @Review1119 | nnadave32 | @Nativenna | 2026-11 | Trial |
-| konatona | Belarus / Russian | @paprika911 | konatona | @konatona1 | 2026-11 | Active |
-| Sacura | Nigeria / English | @sacura0276 | sacura0276 | @malachy36 | 2026-11 | Active |
-| Amano Joshua | Nigeria / English | @Cryptomani1 | Joshua_dev1 | @Cryptomanisxgd | 2026-11 | Active |
-| Siku | Bangladesh / English, Bangla | @siku0x | siku0x | @siku0x | 2026-11 | Active |
-| 0xAlishah | Pakistan / English, Hindi, Urdu | @Alishah0X | 0xalishah | @0xAlishah | 2026-11 | Active |
+| Ambassador | Region / Language | Telegram | Discord | X | GitHub | Local group | Joined | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Jjokkumi Dumok ORB | Korea / Korean | @sondhmam | @sontk8018! | @SYK7836458653 | kkson78 | @orbinum_kr | 2026-11 | Trial |
+| Intern \| Nanotrading | Korea / Korean | @Intern_0_0 | @intern_0_0 | @Myhobby_YT | DGTABC | @orbinum_kr | 2026-11 | Trial |
+| Haris Riyaz | India / English, Hindi, Urdu | @haris_011 | blueberry3341 | @HarisRiyaz5 | harisr1 | @orbinum_southasia | 2026-11 | Trial |
+| Tony | Vietnam / Vietnamese, English | @nilitii | @nilitii | @wintergrrrr | nilitii | @orbinum_vn | 2026-11 | Trial |
+| Nine | Vietnam / Vietnamese | @trong_hieu | chin2704 | @NineEligible | tronghieu2704 | @orbinum_vn | 2026-11 | Trial |
+| Dexa | Indonesia / Indonesian, Malay, English | @dexa555 | Dexanode | @0xdxa_ | Dexanode | @orbinum_idn | 2026-11 | Trial |
+| SIL | Indonesia / English, Indonesian | @adudurizki | silweavers | @silweavers | — | — | 2026-11 | Trial |
+| rimuru10x | Philippines / English, Spanish, Tagalog | @Rimuru_10x | rimuru_10x | @rim_10x | rimuru10x | @orbinum_ph | 2026-11 | Trial |
+| Alchemist | Philippines / Tagalog, English | @Ungratefu | yin9628 | @flur_man | — | @orbinum_ph | 2026-11 | Trial |
+| Hasan Demir | Türkiye / Turkish, English | @kutluhaneth | kutluhaneth | @kutluhaneth | — | — | 2026-11 | Trial |
+| Safihan | Russia / Russian, English | @Safihan | safihan_32501 | @SafihanR | SafihanR | @orbinum_cis | 2026-11 | Trial |
+| Marco Da Rocha | Brazil / Portuguese, English | @pitcoin777 | pitcoin.astr | @pitcoin_ | pitcoin7777 | @orbinum_br | 2026-11 | Trial |
+| nna10 | Brazil / Portuguese, English | @Review1119 | nnadave32 | @Nativenna | Nnadave | @orbinum_br | 2026-11 | Trial |
+| konatona | Belarus / Russian | @paprika911 | konatona | @konatona1 | k0natona | @orbinum_cis | 2026-11 | Active |
+| Sacura | Nigeria / English | @sacura0276 | sacura0276 | @malachy36 | Sacura1 | — | 2026-11 | Active |
+| Amano Joshua | Nigeria / English | @Cryptomani1 | Joshua_dev1 | @Cryptomanisxgd | Cryptomani402 | — | 2026-11 | Active |
+| Siku | Bangladesh / English, Bangla | @siku0x | siku0x | @siku0x | Siku0x | @orbinum_bd | 2026-11 | Active |
+| 0xAlishah | Pakistan / English, Hindi, Urdu | @Alishah0X | 0xalishah | @0xAlishah | theshahali | @orbinum_southasia | 2026-11 | Active |
 
 ---
 
@@ -44,4 +44,4 @@ Members of the [Ambassador-Owned Validator](../program/validator.md) pilot, and 
 3. Submit your first monthly report ([how to report](../guides/reporting.md)). After the trial month, your status changes to `Active` if both sides agree to continue.
 
 ---
-Updated on the 2nd December 2026
+Updated on the 3rd December 2026

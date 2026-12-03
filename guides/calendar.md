@@ -9,7 +9,7 @@ All deadlines are **23:59 UTC**.
 | **1st – last day of the month** | Do your tasks. Only activity from this month counts toward its report. |
 | **By the 5th of the next month** | Submit your report with the [Monthly Contribution Report](https://github.com/orbinum/ambassador-program/issues/new?template=monthly-contribution.yml) template. Late reports are not accepted. |
 | **6th – 12th** | Review and scoring. We may ask for more evidence in your issue, so keep an eye on your GitHub notifications. |
-| **By the 12th** | Scores are posted in each issue and on the program spreadsheet. |
+| **By the 12th** | Scores are posted in each issue and in [`ambassadors/scores/`](../ambassadors/scores/README.md). |
 
 **Trial ambassadors:** your first full month is your trial month. The decision on moving to `Active` is published with that month's results.
 

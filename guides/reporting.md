@@ -52,7 +52,7 @@ Your issue goes through these labels:
 | --- | --- |
 | `report` | Received, waiting for review. |
 | `needs-info` | We commented asking for more evidence. Edit your issue before the deadline. |
-| `scored` | Scored and recorded on the spreadsheet. The issue is then closed. |
+| `scored` | Scored and recorded in [`ambassadors/scores/`](../ambassadors/scores/README.md). The issue is then closed. |
 
 ---
 Updated on the 2nd December 2026
