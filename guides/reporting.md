@@ -29,7 +29,7 @@ Late reports are not accepted. Review and results dates are in the [calendar](./
 | **CC** | Link to the article or video, plus its statistics. |
 | **EM** | Event announcement, date, number of participants, and photos or recording. |
 | **BD** | Who you contacted, what you pitched, and what was handed over to the core team. |
-| **VAL** | Monthly uptime and incident summary. |
+| **VAL** | Telemetry link, a screenshot of your 30-day uptime, and an incident summary. |
 
 Leave out optional tasks you didn't do.
 
@@ -57,4 +57,4 @@ Your issue goes through these labels:
 Don't close your issue yourself. We close it once it's scored. If you close it, it's reopened automatically.
 
 ---
-Updated on the 2nd December 2026
+Updated on the 4th December 2026
