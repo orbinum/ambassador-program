@@ -29,7 +29,6 @@ Orbinum builds privacy infrastructure. That gives ambassadors three obligations 
 - **Self-promotion:** excessive promotion of yourself or personal projects, or spamming Orbinum's channels.
 - **Harassment or hate speech** of any kind.
 - **Plagiarism:** presenting someone else's work as your own without credit or permission.
-- **Price talk:** excessive speculation about ORB's price or investment topics.
 
 ---
-Updated on the 2nd December 2026
+Updated on the 4th December 2026
