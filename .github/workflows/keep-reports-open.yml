@@ -1,0 +1,26 @@
+name: Keep report issues open
+
+# Authors can always close their own issues on GitHub. Report issues stay open
+# until we score them, so reopen any report closed by its non-maintainer author.
+on:
+  issues:
+    types: [closed]
+
+permissions:
+  issues: write
+
+jobs:
+  reopen:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'report') &&
+      github.event.sender.login == github.event.issue.user.login &&
+      !contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          gh issue reopen "$NUMBER" --repo "$REPO"
+          gh issue comment "$NUMBER" --repo "$REPO" --body "Reopened automatically: report issues stay open until they're scored. We close them once scoring is done."
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}

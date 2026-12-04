@@ -54,7 +54,7 @@ Your issue goes through these labels:
 | `needs-info` | We commented asking for more evidence. Edit your issue before the deadline. |
 | `scored` | Scored and recorded in [`ambassadors/scores/`](../ambassadors/scores/README.md). The issue is then closed. |
 
-Don't close your issue yourself. We close it once it's scored.
+Don't close your issue yourself. We close it once it's scored. If you close it, it's reopened automatically.
 
 ---
 Updated on the 2nd December 2026

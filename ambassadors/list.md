@@ -6,7 +6,7 @@ The current Orbinum Network ambassadors.
 
 | Ambassador | Region / Language | Telegram | Discord | X | GitHub | Local group | Joined | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Jjokkumi Dumok ORB | Korea / Korean | @sondhmam | @sontk8018! | @SYK7836458653 | kkson78 | @orbinum_kr | 2026-11 | Trial |
+| Jjokkumi Dumok ORB | Korea / Korean | @sondhmam | @sontk8018! | @SYK783645865313 | kkson78 | @orbinum_kr | 2026-11 | Trial |
 | Intern \| Nanotrading | Korea / Korean | @Intern_0_0 | @intern_0_0 | @Myhobby_YT | DGTABC | @orbinum_kr | 2026-11 | Trial |
 | Haris Riyaz | India / English, Hindi, Urdu | @haris_011 | blueberry3341 | @HarisRiyaz5 | harisr1 | @orbinum_southasia | 2026-11 | Trial |
 | Tony | Vietnam / Vietnamese, English | @nilitii | @nilitii | @wintergrrrr | nilitii | @orbinum_vn | 2026-11 | Trial |
