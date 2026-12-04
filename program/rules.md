@@ -24,7 +24,7 @@ Every month you complete **both core tasks** and **up to 2 optional tasks**. Eac
 | CC | Content Creation | Optional | 1 per month |
 | EM | Event Management | Optional | 1 per month |
 | BD | Business Development | Optional | 1 per month |
-| VAL | Validator Operations | Optional (pilot cohort only) | Day to day |
+| VAL | Validator Operations | Optional (node operators) | Day to day |
 
 For any other type of contribution, contact the team first.
 
@@ -94,9 +94,18 @@ Reach out to projects, wallets, infrastructure providers or exchanges relevant t
 
 ### VAL — Validator Operations
 
-Take part in the [Ambassador-Owned Validator](./validator.md) pilot: monitoring, uptime reporting, upgrade coordination and incident response. Only available to the selected pilot cohort.
+Run an Orbinum testnet node and keep it synced and online all month. It doesn't need to be in the active validator set: what counts is your **30-day uptime**. Each month builds your track record as a node operator, which we'll look at when choosing validators for mainnet.
 
-- **Evaluated on:** uptime contribution, incident response time, reporting quality, and adherence to the runbook.
+| 30-day uptime | Points |
+| --- | --- |
+| ≥ 99% | 25 |
+| ≥ 97% | 20 |
+| ≥ 95% | 15 |
+| ≥ 90% | 10 |
+| < 90% | 0 |
+
+- **Evidence:** telemetry link, a screenshot of your **30-day** uptime, and any incidents that month.
+- Members of the [Ambassador-Owned Validator](./validator.md) pilot cohort are also evaluated on monitoring, upgrade coordination, incident response and adherence to the runbook.
 - **KPI:** Reliability.
 
 ---
@@ -136,4 +145,4 @@ Take part in the [Ambassador-Owned Validator](./validator.md) pilot: monitoring,
 - Be transparent about your contributions, and follow the [Code of Conduct](./code-of-conduct.md).
 
 ---
-Updated on the 2nd December 2026
+Updated on the 4th December 2026
