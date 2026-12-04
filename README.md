@@ -66,6 +66,7 @@ We look for people who:
 | --- | --- |
 | [Ambassador list](./ambassadors/list.md) | Current ambassadors, their status and the validator cohort |
 | [Scores](./ambassadors/scores/README.md) | Monthly scores, rewards and payouts, and how they're calculated |
+| [Reports received outside GitHub](./ambassadors/reports/README.md) | Reports sent as .docx when an ambassador can't open an issue |
 
 A **Technical Ambassador Program** will open after mainnet, alongside the builder ecosystem programme.
 
