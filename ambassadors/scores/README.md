@@ -4,7 +4,7 @@ Monthly scores and rewards for every ambassador. This folder is the official rec
 
 | Month | Status |
 | --- | --- |
-| [November 2026](./2026-11.md) | Collecting reports (due 5 Dec) |
+| [November 2026](./2026-11.md) | Scored, rewards pending pool |
 
 ---
 
