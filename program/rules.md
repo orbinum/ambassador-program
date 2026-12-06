@@ -135,6 +135,9 @@ Run an Orbinum testnet node and keep it synced and online all month. It doesn't 
 | `Validator Cohort` | Active ambassador selected for the validator pilot. |
 | `Inactive` | No longer participating. |
 
+- **No report in your trial month:** you move to `Inactive`. You can apply again later.
+- **No report as `Active`:** you score 0 and earn no reward that month. Two months in a row without a report and you move to `Inactive`.
+
 ## What we expect from ambassadors
 
 - Grow and support a community in your region.
@@ -145,4 +148,4 @@ Run an Orbinum testnet node and keep it synced and online all month. It doesn't 
 - Be transparent about your contributions, and follow the [Code of Conduct](./code-of-conduct.md).
 
 ---
-Updated on the 4th December 2026
+Updated on the 6th December 2026
