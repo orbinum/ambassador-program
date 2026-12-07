@@ -27,7 +27,7 @@ We look for people who:
 
 ## What you get
 
-- Monthly ORB rewards based on your contribution score.
+- Monthly ORB rewards based on your score, locked until TGE and then released over 12 months. See the [rewards projection](./program/rewards.md).
 - Direct access to the core team and early insight into development.
 - Recognition and promotion through official Orbinum channels.
 - Invitations to events, and limited-edition items for ambassadors.
@@ -39,7 +39,7 @@ We look for people who:
 2. **Start as `Trial`.** Your first full month is scored but not rewarded.
 3. **Complete monthly tasks.** Two core tasks are mandatory, plus up to two optional ones.
 4. **Report by the 5th** of the following month, using the issue template.
-5. **Get scored and rewarded.** After the trial, you move to `Active` and earn rewards.
+5. **Get scored and rewarded.** Pass the trial and you move to `Active`, where your score earns ORB.
 
 ---
 
@@ -50,8 +50,9 @@ We look for people who:
 | Document | Read it to learn |
 | --- | --- |
 | [Program rules](./program/rules.md) | Tasks, scoring, rewards and the trial period |
+| [Rewards projection](./program/rewards.md) | How much ORB you can earn, and when you receive it |
 | [Code of Conduct](./program/code-of-conduct.md) | How ambassadors are expected to behave, including privacy-specific rules |
-| [Ambassador-Owned Validator](./program/validator.md) | The validator pilot that funds the reward pool after mainnet |
+| [Ambassador-Owned Validator](./program/validator.md) | The validator pilot run by ambassadors |
 
 **[`guides/`](./guides): how to take part**
 
@@ -65,10 +66,10 @@ We look for people who:
 | Document | Read it to learn |
 | --- | --- |
 | [Ambassador list](./ambassadors/list.md) | Current ambassadors, their status and the validator cohort |
-| [Scores](./ambassadors/scores/README.md) | Monthly scores, rewards and payouts, and how they're calculated |
+| [Scores](./ambassadors/scores/README.md) | Monthly scores and rewards, and how they're calculated |
 | [Reports received outside GitHub](./ambassadors/reports/README.md) | Reports sent as .docx when an ambassador can't open an issue |
 
-A **Technical Ambassador Program** will open after mainnet, alongside the builder ecosystem programme.
+A **Technical Ambassador Program** will open after mainnet, alongside the builder ecosystem program.
 
 ---
-Updated on the 2nd December 2026
+Updated on the 7th December 2026
