@@ -74,15 +74,16 @@ body:
     attributes:
       label: SM - Social Media Engagement (core)
       description: |
-        - One screenshot of your X account analytics overview for the month (impressions, engagement, followers). No X Premium? List the public view count next to each post instead.
-        - Links to all your Orbinum-related posts this month (target: 2 per week)
-        - Optional: analytics screenshots of your top 2-3 Orbinum posts
+        - Links to all your Orbinum-related posts this month (target: 2 per week), with the public view count next to each one
+        - The total views of those posts. It caps your SM score: under 1,000 → max 10, 1,000-2,999 → 15, 3,000-7,999 → 20, 8,000+ → 25
+        - If you have X Premium: one screenshot of your X account analytics overview for the month
         Per-tweet screenshots of every post are not required.
       placeholder: |
-        Account overview: (paste screenshot)
         Posts:
-        1. https://x.com/...
-        2. https://x.com/...
+        1. https://x.com/... - 350 views
+        2. https://x.com/... - 120 views
+        Total views: 470
+        Account overview (optional): (paste screenshot)
     validations:
       required: true
 

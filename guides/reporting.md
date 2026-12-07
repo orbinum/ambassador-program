@@ -24,7 +24,7 @@ Late reports are not accepted. Review and results dates are in the [calendar](./
 | Task | What to include |
 | --- | --- |
 | **CM** | A screenshot of your Telegram group's Combot statistics (Combot links need a login, so we can't open them), examples of support interactions (screenshots or links), and links to the announcements you translated. |
-| **SM** | Links to all your Orbinum posts that month, plus one screenshot of your X account analytics overview (impressions, engagement, followers). **No X Premium?** List the public view count next to each post instead. Analytics for your top 2–3 posts are optional. You don't need a screenshot of every post. |
+| **SM** | Links to all your Orbinum posts that month, **with the public view count next to each one and the total**. Your total views cap your SM score (see [SM](../program/rules.md#sm--social-media-engagement)). Add one screenshot of your X account analytics overview (impressions, engagement, followers) if you have X Premium. You don't need a screenshot of every post. |
 | **DOC** | Pull request link, or a public link to the published document. |
 | **CC** | Link to the article or video, plus its statistics. |
 | **EM** | Event announcement, date, number of participants, and photos or recording. |
