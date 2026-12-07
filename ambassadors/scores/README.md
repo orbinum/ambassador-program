@@ -12,7 +12,7 @@ Monthly scores and rewards for every ambassador. This folder is the official rec
 
 1. **Each task is scored from 0 to 25.** CM and SM are mandatory. Up to 2 optional tasks are scored, so the maximum is 4 tasks × 25 = **100 points**. `—` means the task was not attempted. SM is capped by the views of the reported posts (see [SM](../../program/rules.md#sm--social-media-engagement)).
 2. **Paid ambassadors:** `Active` and `Trial` ambassadors with at least 30 points and at least 10 in each of CM and SM. Everyone else earns 0, and their points are left out of the total.
-3. **ORB per point = 33,333 ÷ the total points of paid ambassadors that month**, up to a maximum of 40.
+3. **ORB per point = the monthly pool ÷ the total points of paid ambassadors that month**, up to a maximum of 40.
 4. **Reward = your points × ORB per point**, rounded down to a whole ORB. Anything not paid out stays in the Treasury.
 5. Rewards go into each ambassador's locked balance and are released from TGE, as explained in the [program rules](../../program/rules.md#scoring-and-rewards).
 
@@ -22,8 +22,8 @@ Scores are set by the Growth Lead, with input from the core team, against the cr
 
 | Input | Value |
 | --- | --- |
-| Program budget | Up to 500,000 ORB (0.05% of total supply), November 2026 – January 2028 |
-| Monthly pool | Up to 33,333 ORB |
+| Program budget | Up to 1,000,000 ORB (0.1% of total supply), November 2026 – January 2028 |
+| Monthly pool | 33,333 ORB for November 2026, then up to 66,667 ORB |
 | Maximum ORB per point | 40 (from December 2026) |
 | Minimum to be paid | 30 points, with at least 10 in CM and 10 in SM |
 | Paid ambassadors per month | Up to 20 (`Active`, and `Trial` ambassadors who pass) |

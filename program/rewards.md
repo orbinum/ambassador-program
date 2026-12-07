@@ -4,33 +4,31 @@ A simple guide to how much ORB you can earn as an ambassador, and when you recei
 
 ## How it works
 
-1. **Every month, up to 33,333 ORB are shared among the paid ambassadors.** The program has up to 500,000 ORB in total, shared out in 15 monthly pools for work from November 2026 to January 2028.
-2. **Your share depends on your points.** Your reward = your points × ORB per point, where ORB per point = 33,333 ÷ the total points of all paid ambassadors that month, up to a maximum of 40.
+1. **Every month, up to 66,667 ORB are shared among the paid ambassadors.** The program has up to 1,000,000 ORB in total, shared out in 15 monthly pools for work from November 2026 to January 2028.
+2. **Your share depends on your points.** Your reward = your points × ORB per point, where ORB per point = 66,667 ÷ the total points of all paid ambassadors that month, up to a maximum of 40.
 3. **You need at least 30 points to be paid**, with at least 10 in each of CM and SM. Your SM score is capped by the views your Orbinum posts get. See [SM](./rules.md#sm--social-media-engagement).
 4. **Rewards are locked until TGE** (expected February 2027). At TGE you receive 20% of your balance. The rest is released monthly, and **everything is paid by 12 months after TGE** (February 2028).
 5. **If you leave before February 2028**, you lose whatever is still locked.
 
 ## What you earn in a month
 
-ORB per point changes with how many ambassadors there are and how well they score. The more total points, the less each point is worth. A point is never worth more than 40 ORB: below 834 total points, the maximum applies and the rest of the pool stays in the Treasury.
+A point is worth **40 ORB** as long as the total points of all paid ambassadors stay at 1,666 or less, for example 20 ambassadors averaging 80 points. Whatever isn't paid out stays in the Treasury. Above 1,666 total points, the pool is shared and each point is worth a little less.
 
 | Total points of all ambassadors | Example | ORB per point | 30 points | 50 points | 70 points | 90 points |
 | --- | --- | --- | --- | --- | --- | --- |
-| 833 or less | 10 ambassadors, 50 points each | 40 (maximum) | 1,200 | 2,000 | 2,800 | 3,600 |
-| 1,000 | 20 ambassadors, 50 points each | ~33 | 1,000 | 1,666 | 2,333 | 3,000 |
-| 1,200 | 20 ambassadors, 60 points each | ~28 | 833 | 1,388 | 1,944 | 2,500 |
+| 1,666 or less | 20 ambassadors, 70 points each | 40 (maximum) | 1,200 | 2,000 | 2,800 | 3,600 |
+| 1,800 | 20 ambassadors, 90 points each | ~37 | 1,111 | 1,851 | 2,592 | 3,333 |
 
-In November 2026 the 11 paid ambassadors scored 555 points in total, so each point was worth **60.06 ORB**. See [November 2026 scores](../ambassadors/scores/2026-11.md). The 40 ORB maximum applies from December 2026.
+In November 2026 the pool was 33,333 ORB and the 11 paid ambassadors scored 555 points in total, so each point was worth **60.06 ORB**. See [November 2026 scores](../ambassadors/scores/2026-11.md). The 66,667 ORB pool and the 40 ORB maximum apply from December 2026.
 
 ## What you earn over the whole program
 
-If you keep the same score in all 15 monthly pools, from November 2026 to January 2028:
+If you keep the same score every month, from November 2026 to January 2028 (15 months):
 
 | Total points of all ambassadors | 30 points | 50 points | 70 points | 90 points |
 | --- | --- | --- | --- | --- |
-| 833 or less | 18,000 | 30,000 | 42,000 | 54,000 |
-| 1,000 | 15,000 | 25,000 | 35,000 | 45,000 |
-| 1,200 | 12,500 | 20,833 | 29,167 | 37,500 |
+| 1,666 or less | 18,000 | 30,000 | 42,000 | 54,000 |
+| 1,800 | 16,667 | 27,778 | 38,889 | 50,000 |
 
 ## When you receive it
 
@@ -63,7 +61,7 @@ If you left after the August 2027 release, you would have received 11,643 ORB an
 - Your trial month is paid at your score if you pass the trial. Up to 20 ambassadors are paid each month, if they reach the 30-point minimum.
 - Unpaid ORB, from the 40 ORB maximum or from ambassadors below the minimum, stays in the Treasury.
 - After mainnet, extra bonuses may be paid depending on how the Treasury performs. They aren't guaranteed, so they're not included in these numbers.
-- If TGE moves, the releases move with it, and the program keeps paying 33,333 ORB a month until the month before the last release.
+- If TGE moves, the releases move with it, and the program keeps paying up to 66,667 ORB a month until the month before the last release.
 
 ---
 Updated on the 7th December 2026
