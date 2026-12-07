@@ -12,7 +12,6 @@ The current Orbinum Network ambassadors.
 | Tony | Vietnam / Vietnamese, English | @nilitii | @nilitii | @wintergrrrr | nilitii | @orbinum_vn | 2026-11 | Active |
 | Nine | Vietnam / Vietnamese | @trong_hieu | chin2704 | @NineEligible | tronghieu2704 | @orbinum_vn | 2026-11 | Active |
 | Dexa | Indonesia / Indonesian, Malay, English | @dexa555 | Dexanode | @0xdxa_ | Dexanode | @orbinum_idn | 2026-11 | Active |
-| SIL | Indonesia / English, Indonesian | @adudurizki | silweavers | @silweavers | — | — | 2026-11 | Inactive |
 | rimuru10x | Philippines / English, Spanish, Tagalog | @Rimuru_10x | rimuru_10x | @rim_10x | rimuru10x | @orbinum_ph | 2026-11 | Active |
 | Alchemist | Philippines / Tagalog, English | @Ungratefu | yin9628 | @flur_man | — | @orbinum_ph | 2026-11 | Active |
 | Hasan Demir | Türkiye / Turkish, English | @kutluhaneth | kutluhaneth | @kutluhaneth | — | — | 2026-11 | Inactive |
