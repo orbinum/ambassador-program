@@ -50,6 +50,7 @@ Create short, quality content or memes about Orbinum on X or other platforms, an
 - **Evaluated on:** content quality and quantity, relevance, creativity, reach and impact.
 - **KPI:** Quality & Interaction.
 - **Reach caps your SM score.** Add up the public views of the Orbinum posts you report that month. Within the cap, quality, relevance and creativity decide your score. Applies from December 2026.
+- **Only organic views count.** Bought views, bots, engagement groups and giveaways in exchange for reposts don't count. If we find them, your SM score is 0 that month. If it happens again, you're removed from the program.
 
 | Views of your Orbinum posts in the month | Maximum SM score |
 | --- | --- |
@@ -127,6 +128,7 @@ Run an Orbinum testnet node and keep it synced and online all month. It doesn't 
 - **If TGE moves:** the releases move with it, and the program runs until the month before the last release. The monthly pool stays at 33,333 ORB, so the budget grows by that amount for each month of delay.
 - **Leaving:** if you leave or are removed, whatever hasn't been released yet goes back to the Treasury.
 - **Bonuses after mainnet:** depending on how the Treasury performs after mainnet, extra bonuses may be paid on top of the monthly pool. They aren't guaranteed. Any bonus is announced in advance and recorded in that month's scores file.
+- **Quarterly review:** the SM view thresholds and the 40 ORB maximum per point are reviewed every quarter. Any change is announced at least one month before it applies.
 - **Group work:** if you work with other ambassadors (for example, co-running a local group or meetup), each of you reports it individually, says it's group work, and describes your own part. Points are given individually.
 - **Who scores:** the Growth Lead, with input from the core team. When the "Lead Ambassador" role is activated, a council of Lead Ambassadors may take over assessment.
 - Scores and rewards are published in [`ambassadors/scores/`](../ambassadors/scores/README.md), one file per month, along with the full calculation.
@@ -143,7 +145,7 @@ Run an Orbinum testnet node and keep it synced and online all month. It doesn't 
 
 - **Passing the trial:** you need at least **30 points in total** and at least **10 points in each core task** (CM and SM). Below that, the trial is either extended one month or ended.
 - **No report in your trial month:** you move to `Inactive`. You can apply again later.
-- **Below the minimum as `Active`:** under 30 points, or under 10 in CM or SM, earns nothing that month. See [Who is paid](#scoring-and-rewards).
+- **Below the minimum as `Active`:** under 30 points, or under 10 in CM or SM, earns nothing that month. See [Who is paid](#scoring-and-rewards). Two months in a row below the minimum and you move to `Inactive`.
 - **No report as `Active`:** you score 0 and earn no reward that month. Two months in a row without a report and you move to `Inactive`.
 
 ## What we expect from ambassadors
