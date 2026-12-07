@@ -12,7 +12,7 @@ Late reports are not accepted. Review and results dates are in the [calendar](./
 
 - **One report per month.** Don't combine several months in one report.
 - **Everything goes in the issue body.** To fix or add something, edit the issue instead of adding comments.
-- **Only evidence from the reporting month counts.** A post from the 2nd of next month belongs in next month's report.
+- **The reporting month is the calendar month, from the 1st to the last day.** Only evidence from those dates counts. A post from the 2nd of next month belongs in next month's report, even though this one is due on the 5th.
 - **Links must be public.** We can't score what we can't open.
 - **Only published work counts.** Drafts, unpublished articles and work still under review aren't scored. Report them in the month they're published.
 - **The issue is public.** Don't include your legal name or any personal data beyond your handles and wallet address.
@@ -23,7 +23,7 @@ Late reports are not accepted. Review and results dates are in the [calendar](./
 
 | Task | What to include |
 | --- | --- |
-| **CM** | Combot statistics link for your Telegram group, examples of support interactions (screenshots or links), and links to the announcements you translated. |
+| **CM** | A screenshot of your Telegram group's Combot statistics (Combot links need a login, so we can't open them), examples of support interactions (screenshots or links), and links to the announcements you translated. |
 | **SM** | Links to all your Orbinum posts that month, plus one screenshot of your X account analytics overview (impressions, engagement, followers). **No X Premium?** List the public view count next to each post instead. Analytics for your top 2–3 posts are optional. You don't need a screenshot of every post. |
 | **DOC** | Pull request link, or a public link to the published document. |
 | **CC** | Link to the article or video, plus its statistics. |
@@ -51,10 +51,10 @@ Your issue goes through these labels:
 | Label | Meaning |
 | --- | --- |
 | `report` | Received, waiting for review. |
-| `needs-info` | We commented asking for more evidence. Edit your issue before the deadline. |
+| `needs-info` | We commented asking for more evidence. Edit your issue by the date in our comment. |
 | `scored` | Scored and recorded in [`ambassadors/scores/`](../ambassadors/scores/README.md). The issue is then closed. |
 
 Don't close your issue yourself. We close it once it's scored. If you close it, it's reopened automatically.
 
 ---
-Updated on the 4th December 2026
+Updated on the 7th December 2026
