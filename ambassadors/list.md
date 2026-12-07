@@ -31,7 +31,7 @@ The current Orbinum Network ambassadors.
 
 Members of the [Ambassador-Owned Validator](../program/validator.md) pilot, and their on-call window.
 
-| Agent | Time zone | On-call window | Joined cohort |
+| Ambassador | Time zone | On-call window | Joined cohort |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
@@ -41,7 +41,7 @@ Members of the [Ambassador-Owned Validator](../program/validator.md) pilot, and 
 
 1. Apply through the [application form](https://forms.gle/GKk6rv2RzavsV7YX6) and join the [Orbinum Discord](https://discord.com/invite/orbinum).
 2. Once accepted, you are added here with `Trial` status.
-3. Submit your first monthly report ([how to report](../guides/reporting.md)). After the trial month, your status changes to `Active` if both sides agree to continue.
+3. Submit your first monthly report ([how to report](../guides/reporting.md)). After the trial month, you move to `Active` if you [pass the trial](../program/rules.md#trial-period-and-status).
 
 ---
-Updated on the 6th December 2026
+Updated on the 7th December 2026
