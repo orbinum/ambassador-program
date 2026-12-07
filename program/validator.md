@@ -5,22 +5,22 @@
 ## At a glance
 
 - A small cohort of ambassadors operates **one** Orbinum validator node.
-- After mainnet, that node's staking emissions **fund the reward pool for the whole Ambassador Program**.
+- After mainnet, that node's staking emissions go to the Ecosystem & Foundation Treasury, which funds the Ambassador Program.
 - The core team keeps the stash key and **bears slashing risk** during the pilot.
-- Emissions **decrease over time**: the pool is largest in the first years and levels off after year 10. [Read how](#how-emissions-work--read-this-before-you-join).
+- Emissions **decrease over time**: they are largest in the first years and level off after year 10. [Read how](#how-emissions-work--read-this-before-you-join).
 - Cohort members are scored through the [VAL task](./rules.md#val--validator-operations), like any other task.
 
 ---
 
 ### What
 
-A single Orbinum validator node (one of up to 100 active validator seats), operated collectively by a small cohort of ambassadors. The cohort runs the node, and the node's staking emissions fund the Ambassador Reward Pool.
+A single Orbinum validator node (one of up to 100 active validator seats), operated collectively by a small cohort of ambassadors. The cohort runs the node, and the node's staking emissions go to the Ecosystem & Foundation Treasury, which funds the Ambassador Program.
 
 ### Why
 
 Three reasons, in order of importance.
 
-1. **Rewards should come from emissions.** Ambassador programmes usually get funded out of a treasury, which means they compete with engineering for cash. This one pays for itself out of the 30% of supply already allocated to staking rewards.
+1. **It helps the program pay for itself.** The Ambassador Program is funded by the Ecosystem & Foundation Treasury. The node's staking emissions go back to that Treasury, so over time the program draws less on it.
 2. **It decentralises the validator set as a side effect.** Orbinum's validators are elected by Nominated Proof-of-Stake, but admission is still permissioned: candidates must be on an allowlist kept by governance. Handing one slot to the community is the first real step toward a set that is not entirely core-team-operated.
 3. **Ownership beats point farming.** An ambassador who co-operates a node has a reason to care about uptime, upgrades and network health. That is a different relationship than completing weekly tasks for credits.
 
@@ -28,7 +28,7 @@ Three reasons, in order of importance.
 
 **One slot. One node. One cohort.** We are deliberately not launching this at scale.
 
-A validator that goes down earns nothing for the blocks it misses, and one that is slashed loses stake. Either damages the network and the programme at once. We would rather run one node well for two quarters and learn what breaks than run five badly. Expansion is reviewed at the end of the pilot, and only then.
+A validator that goes down earns nothing for the blocks it misses, and one that is slashed loses stake. Either damages the network and the program at once. We would rather run one node well for two quarters and learn what breaks than run five badly. Expansion is reviewed at the end of the pilot, and only then.
 
 ---
 
@@ -49,8 +49,8 @@ Phase 1 exists so that nobody touches a mainnet key without having already opera
 
 1. The core team allocates one validator slot to the cohort.
 2. The node earns staking rewards like any other validator: a share of each era's reward by era points, from which it keeps its commission and pays its nominators.
-3. The rewards this node earns form the **Ambassador Reward Pool**, replacing the program reserve used before TGE.
-4. The pool is distributed using the existing monthly scoring — achievement percentage, surplus rules and quarterly bonus all unchanged.
+3. The rewards this node earns go to the Ecosystem & Foundation Treasury, which funds the Ambassador Program.
+4. Ambassadors keep being rewarded through the monthly scoring in the [program rules](./rules.md#scoring-and-rewards).
 
 ---
 
@@ -67,11 +67,13 @@ The **Staking & NPoS Rewards** allocation is 30% of the 1,000,000,000 ORB total 
 
 Three consequences every ambassador should understand up front.
 
-**1. The pool is largest early and shrinks over the first ten years.** Yearly issuance falls from 45M to 20M ORB. Nobody should join expecting a flat income.
+**1. The node earns most in the early years.** Yearly issuance falls from 45M to 20M ORB over the first ten years.
 
-**2. One node's share falls as the validator set grows.** Each era's reward is split among the active validators by era points (20 points per block authored). Governance can raise the active set up to 100 seats, and as it grows, the share earned by any single node, including this one, decreases. A node that is offline earns no points for the slots it misses. The monthly pool figure is therefore republished each quarter rather than fixed once.
+**2. One node's share falls as the validator set grows.** Each era's reward is split among the active validators by era points (20 points per block authored). Governance can raise the active set up to 100 seats, and as it grows, the share earned by any single node, including this one, decreases. A node that is offline earns no points for the slots it misses.
 
-**3. After year 10, the pool levels off.** Staking rewards continue at 20,000,000 ORB a year of new issuance, so this node keeps earning, but at a lower level than in the early years. The program's funding model will be reviewed openly with the core team and the community before that point.
+**3. After year 10, earnings level off.** Staking rewards continue at 20,000,000 ORB a year of new issuance, so this node keeps earning, but at a lower level than in the early years.
+
+Ambassador rewards don't depend on what this node earns: they come from the program budget in the [program rules](./rules.md#scoring-and-rewards).
 
 ---
 
@@ -85,7 +87,7 @@ Three consequences every ambassador should understand up front.
 - Demonstrated technical capability — prior node operation, sysadmin experience, or completion of the Phase 1 testnet node setup.
 - Time-zone spread is a selection factor. A cohort that is all in one region cannot hold a rota.
 
-**Rotation:** Reviewed each quarter. An ambassador who drops below 80% average, or who misses on-call duties twice, returns to the standard programme and the seat is reopened.
+**Rotation:** Reviewed each quarter. An ambassador who drops below 80% average, or who misses on-call duties twice, returns to the standard program and the seat is reopened.
 
 ---
 
@@ -94,9 +96,9 @@ Three consequences every ambassador should understand up front.
 This is the part that has to be unambiguous, so it is stated plainly.
 
 - **Ambassadors operate the node. They do not hold the stash key.** The stash, and the validator's self-bond (indicatively 100,000 ORB on mainnet), remain with the core team. Session keys are rotated and held by the operating cohort.
-- **The core team bears slashing risk during the pilot.** On Orbinum, a validator is slashed on its own bond for signing conflicting finality votes; downtime is not slashed. The cohort is not personally liable for a slash. This is deliberate: asking unpaid community members to carry financial liability for infrastructure would select for the wrong people and would be unfair.
+- **The core team bears slashing risk during the pilot.** On Orbinum, a validator is slashed on its own bond for signing conflicting finality votes; downtime is not slashed. The cohort is not personally liable for a slash. This is deliberate: asking community members to carry financial liability for infrastructure would select for the wrong people and would be unfair.
 - **A slash still has consequences.** A slashing event triggers an immediate incident review and suspends reward distribution from the node until the cause is resolved and the runbook is amended.
-- **Any cohort member may escalate to the core team at any time, for any reason, without penalty.** Nobody should feel they have to solve an incident alone to protect their standing in the programme.
+- **Any cohort member may escalate to the core team at any time, for any reason, without penalty.** Nobody should feel they have to solve an incident alone to protect their standing in the program.
 
 ---
 
@@ -116,11 +118,9 @@ This is the part that has to be unambiguous, so it is stated plainly.
 
 ## Reward distribution
 
-The node's emissions go to the Ambassador Reward Pool. The pool is then distributed across the **whole Ambassador Program**, not only the validator cohort.
+The node's emissions go to the Ecosystem & Foundation Treasury, which funds the **whole Ambassador Program**, not only the validator cohort.
 
-This is intentional. The validator funds the programme; it is not a private income stream for the people who happen to hold the seat. Cohort members earn their share through the VAL optional task like any other task, at the same 25-point ceiling.
-
-If the pool exceeds what the monthly scoring distributes, the surplus rules in the [program rules](./rules.md#scoring-and-rewards) apply unchanged: equal distribution to those who achieved ≥80%, and if nobody did, it remains in the Ecosystem & Foundation Treasury.
+This is intentional. The validator supports the program; it is not a private income stream for the people who happen to hold the seat. Cohort members earn their share through the VAL optional task like any other task, at the same 25-point ceiling.
 
 ---
 
@@ -129,11 +129,11 @@ If the pool exceeds what the monthly scoring distributes, the surplus rules in t
 The pilot is reviewed at the end of its second full quarter of mainnet operation. The review covers:
 
 - Uptime and incident record against target.
-- Whether emissions covered the reward pool, and by what margin.
+- How the node's emissions compare with the program's budget.
 - Whether cohort rotation worked or concentrated on one or two people.
 - Whether the runbook held up under real incidents.
 
 Expansion beyond one slot is decided at that review, published on this repository, and not before.
 
 ---
-Updated on the 2nd December 2026
+Updated on the 7th December 2026
