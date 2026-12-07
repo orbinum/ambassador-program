@@ -60,7 +60,7 @@ If you left after the August 2027 release, you would have received 11,643 ORB an
 ## Good to know
 
 - These are projections. Your real reward depends on your score and on everyone else's each month.
-- Trial months aren't paid. Up to 20 `Active` ambassadors are paid each month, if they reach the 30-point minimum.
+- Your trial month is paid at your score if you pass the trial. Up to 20 ambassadors are paid each month, if they reach the 30-point minimum.
 - Unpaid ORB, from the 40 ORB maximum or from ambassadors below the minimum, stays in the Treasury.
 - After mainnet, extra bonuses may be paid depending on how the Treasury performs. They aren't guaranteed, so they're not included in these numbers.
 - If TGE moves, the releases move with it, and the program keeps paying 33,333 ORB a month until the month before the last release.

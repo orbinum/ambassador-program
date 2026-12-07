@@ -36,10 +36,10 @@ We look for people who:
 ## How it works
 
 1. **Apply** through the [application form](https://forms.gle/GKk6rv2RzavsV7YX6) and join the [Orbinum Discord](https://discord.com/invite/orbinum).
-2. **Start as `Trial`.** Your first full month is scored but not rewarded.
+2. **Start as `Trial`.** Your first full month is scored, and paid at your score if you pass.
 3. **Complete monthly tasks.** Two core tasks are mandatory, plus up to two optional ones.
 4. **Report by the 5th** of the following month, using the issue template.
-5. **Get scored and rewarded.** Pass the trial and you move to `Active`, where your score earns ORB.
+5. **Get scored and rewarded.** Pass the trial and you move to `Active`. Every month your score earns ORB.
 
 ---
 

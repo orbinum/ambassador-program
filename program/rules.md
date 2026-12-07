@@ -123,7 +123,7 @@ Run an Orbinum testnet node and keep it synced and online all month. It doesn't 
 
 - **Budget:** the program has up to **500,000 ORB** (0.05% of the total supply) from the [Ecosystem & Foundation Treasury](https://docs.orbinum.network/economy/distribution), shared out in **15 monthly pools** for work from November 2026 to January 2028. Assuming TGE in February 2027, everything is paid by 12 months after TGE (February 2028).
 - **Monthly pool: up to 33,333 ORB, shared by points.** ORB per point = 33,333 ÷ the points of all paid ambassadors that month, up to a maximum of **40 ORB per point**. Your reward = your points × ORB per point. When the maximum applies, the rest of the pool goes back to the Treasury. The maximum applies from December 2026.
-- **Who is paid:** `Active` ambassadors who score at least **30 points** that month, with at least **10 in each core task** (CM and SM), up to **20** in a month. Below that minimum you earn nothing that month, and your points don't count toward the total. Trial months aren't paid.
+- **Who is paid:** `Active` and `Trial` ambassadors who score at least **30 points** that month, with at least **10 in each core task** (CM and SM), up to **20** in a month. Below that minimum you earn nothing that month, and your points don't count toward the total.
 - **Vesting:** nothing is paid before TGE. Your rewards build up in a locked balance. At TGE, **20%** of it is released. Then, for the next 12 months, part of it is released every month: your locked balance ÷ the releases left. Rewards earned after TGE are added to the balance.
 - **If TGE moves:** the releases move with it, and the program runs until the month before the last release. The monthly pool stays at 33,333 ORB, so the budget grows by that amount for each month of delay.
 - **Leaving:** if you leave or are removed, whatever hasn't been released yet goes back to the Treasury.
@@ -138,12 +138,12 @@ Run an Orbinum testnet node and keep it synced and online all month. It doesn't 
 
 | Status | Meaning |
 | --- | --- |
-| `Trial` | Your first full month. It is scored and reviewed, but not rewarded. At the end of it, both sides decide whether to continue. |
+| `Trial` | Your first full month. It is scored and reviewed, and paid at your score if you pass. At the end of it, both sides decide whether to continue. |
 | `Active` | Trial passed. You earn monthly rewards. |
 | `Validator Cohort` | Active ambassador selected for the validator pilot. |
 | `Inactive` | No longer participating. |
 
-- **Passing the trial:** you need at least **30 points in total** and at least **10 points in each core task** (CM and SM). Below that, the trial is either extended one month or ended.
+- **Passing the trial:** you need at least **30 points in total** and at least **10 points in each core task** (CM and SM). If you pass, your trial month is paid at your score, like an `Active` month. Below that, the trial month isn't paid, and the trial is either extended one month or ended.
 - **No report in your trial month:** you move to `Inactive`. You can apply again later.
 - **Below the minimum as `Active`:** under 30 points, or under 10 in CM or SM, earns nothing that month. See [Who is paid](#scoring-and-rewards). Two months in a row below the minimum and you move to `Inactive`.
 - **No report as `Active`:** you score 0 and earn no reward that month. Two months in a row without a report and you move to `Inactive`.
