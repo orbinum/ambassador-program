@@ -1,0 +1,153 @@
+name: Ambassador Application
+description: Apply to become an Orbinum ambassador.
+title: "Application - [your name or nickname]"
+labels: ["application"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Edit the title, for example: `Application - Tony`. One application per person. If you need to fix something, **edit the issue** instead of adding comments.
+        This issue is **public**. Do not include your legal name, email, phone number or any other personal data beyond what the form asks for.
+        We will never ask for your seed phrase, spending key or vault data, here or in any follow-up. Anyone who does is not from Orbinum.
+        Before applying, read the [program rules](https://github.com/orbinum/ambassador-program/blob/main/program/rules.md) and the [Code of Conduct](https://github.com/orbinum/ambassador-program/blob/main/program/code-of-conduct.md).
+
+  - type: input
+    id: telegram
+    attributes:
+      label: Telegram username
+      placeholder: "@handle"
+    validations:
+      required: true
+
+  - type: input
+    id: discord
+    attributes:
+      label: Discord username
+      placeholder: handle
+    validations:
+      required: true
+
+  - type: input
+    id: x
+    attributes:
+      label: X handle
+      placeholder: "@handle"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: region
+    attributes:
+      label: Region you would represent
+      options:
+        - Europe
+        - South Asia
+        - East Asia
+        - Central Asia
+        - Southeast Asia
+        - Middle East
+        - Africa
+        - North America
+        - Latin America
+        - Oceania
+    validations:
+      required: true
+
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      description: The country only, not your city or address.
+    validations:
+      required: true
+
+  - type: input
+    id: languages
+    attributes:
+      label: Languages you speak fluently
+      placeholder: English, Indonesian
+    validations:
+      required: true
+
+  - type: dropdown
+    id: skills
+    attributes:
+      label: Strongest skill areas
+      description: Pick one or more.
+      multiple: true
+      options:
+        - Community management
+        - Social media
+        - Content creation
+        - Documentation and translation
+        - Events
+        - Business development
+        - Node operation
+        - Development
+        - Art and memes
+    validations:
+      required: true
+
+  - type: textarea
+    id: experience
+    attributes:
+      label: Previous Web3 or ambassador experience
+      description: Name the projects and what you did. Write "None" if this is your first program.
+    validations:
+      required: true
+
+  - type: textarea
+    id: links
+    attributes:
+      label: Links to previous work
+      description: Posts, articles, videos, communities or events. Links must be public.
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why do you want to be an Orbinum ambassador?
+      description: Tell us what interests you about Orbinum and what you would do in your first month.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: validator
+    attributes:
+      label: Would you run a testnet node?
+      description: Optional task, not required to join. See the [node requirements](https://docs.orbinum.network/validators/running-a-validator).
+      options:
+        - "Yes"
+        - "Yes, with guidance"
+        - "No"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: lead
+    attributes:
+      label: Are you interested in becoming a Lead Ambassador in the future?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
+
+  - type: input
+    id: referral
+    attributes:
+      label: Who referred you, if anyone?
+      placeholder: "@handle"
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have read the program rules and the Code of Conduct, and I agree to follow them.
+          required: true
+        - label: I understand that my first full month is a trial, paid at my score only if I pass it, and that rewards are locked until TGE.
+          required: true
+        - label: I understand that monthly reports are mandatory and public.
+          required: true
+        - label: I understand that this application is public.
+          required: true
